@@ -16,7 +16,7 @@ BC及相关行业公司广告合作，请联系：sedaquan@gmail.com
 
 ni63.com
 
-[ni63.com](ni63.com)
+[http://ni63.com](http://ni63.com)
 
 [www.ni63.com](www.ni63.com)
 
