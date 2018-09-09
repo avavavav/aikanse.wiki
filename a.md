@@ -10,32 +10,32 @@
 
 BC及相关行业公司广告合作，请联系：sedaquan@gmail.com
 
-方法1：大陆最新地址
+### 方法1：大陆最新地址
 
 如果网址打不开，请多尝试几个
 
-ni63.com
+[www.ni63.com](http://www.ni63.com)
 
-[http://ni63.com](ni63.com)
+[www.ni63.com](http://www.ni63.com)
 
-[www.ni63.com](www.ni63.com)
+[www.ni63.com](http://www.ni63.com)
 
-[www.qv34.com](www.qv34.com)
+[www.qv34.com](http://www.qv34.com)
 
-[www.qv34.com](www.qv34.com)
+[www.qv34.com](http://www.qv34.com)
 
-[www.qv34.com](www.qv34.com)
+[www.qv34.com](http://www.qv34.com)
 
-方法2：开车微信公众号
+### 方法2：开车微信公众号
 每晚8点钟，准时开车
 
 二维码图片
 
-方法3：扫码下载安卓APP
+### 方法3：扫码下载安卓APP
 
 APP下载图片
 
-方法4：点击下载发布器,自动获取最新网址
+### 方法4：点击下载发布器,自动获取最新网址
 
 点我→PC端发布器下载(仅WIN电脑端使用,如报毒请加入白名单)←点我
 
