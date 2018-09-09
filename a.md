@@ -14,9 +14,9 @@ BC及相关行业公司广告合作，请联系：sedaquan@gmail.com
 
 如果网址打不开，请多尝试几个
 
-[www.ni63.com](www.ni63.com)
+[ni63.com](ni63.com)
 
-[www.ni63.com](www.ni63.com)
+[ni63.com](ni63.com)
 
 [www.ni63.com](www.ni63.com)
 
